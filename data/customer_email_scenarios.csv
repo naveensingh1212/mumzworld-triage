@@ -1,0 +1,43 @@
+id,email_text,expected_category,expected_urgency,expected_sentiment,notes
+DEL-001,"My order was supposed to arrive yesterday and the tracking has not moved. I need it for my baby shower today. Please help.",delivery_issue,critical,pleading,Deadline today
+DEL-002,"I paid for fast delivery but my diapers still have not arrived after 5 days. This is ridiculous.",delivery_issue,high,angry,Delayed essential baby item
+DEL-003,"The courier says delivered but I never received anything. Nobody called me.",delivery_issue,medium,frustrated,Never arrived
+DEL-004,"My package went to the wrong address and the driver is not answering.",delivery_issue,medium,frustrated,Wrong address
+DEL-005,"The app shows shipped but there is no tracking update for 3 days.",delivery_issue,low,neutral,Tracking unclear
+DEL-006,"I am flying tomorrow and the stroller has not arrived. I need an urgent update.",delivery_issue,critical,pleading,Flight tomorrow
+DEL-007,"Why promise same day delivery if you cannot deliver? I waited all day and nothing came!!!",delivery_issue,high,angry,Angry delay
+DEL-008,"Order MW1008 is late. Can you please tell me when it will arrive?",delivery_issue,low,neutral,Simple delivery question
+DEL-009,"The driver cancelled delivery twice and my baby formula is still missing.",delivery_issue,high,frustrated,Child care item
+DEL-010,"The courier asked me to collect from a location far away although I selected home delivery.",delivery_issue,medium,frustrated,Delivery service failure
+DEL-011,"My order has been out for delivery since morning. It is now night and no one contacted me.",delivery_issue,medium,frustrated,No courier contact
+DEL-012,"I changed my address before dispatch but it is still going to the old location.",delivery_issue,medium,frustrated,Address correction
+DEL-013,"Thank you for the amazing delivery service. Three days late and still no diapers.",delivery_issue,high,angry,Sarcasm about delay
+REF-001,"I returned the breast pump two weeks ago and still did not receive my refund.",refund_issue,medium,frustrated,Delayed refund
+REF-002,"You refunded only half the amount. I paid AED 420 and received AED 210.",refund_issue,medium,frustrated,Partial refund
+REF-003,"I cancelled my order immediately but the money is still not back in my account.",refund_issue,medium,frustrated,Missing refund
+REF-004,"I have emailed 5 times about my refund. If this is not solved today I will report it.",refund_issue,critical,angry,Legal/reporting threat today
+REF-005,"When will my refund be processed for order MW1018?",refund_issue,low,neutral,Refund status question
+REF-006,"My refund was sent to store credit but I asked for bank refund.",refund_issue,medium,frustrated,Wrong refund method
+QUAL-001,"The baby monitor arrived damaged and the screen does not turn on.",quality_issue,medium,frustrated,Damaged defective item
+QUAL-002,"The toy has a sharp broken edge. This is dangerous for my child.",quality_issue,critical,angry,Safety issue
+QUAL-003,"The stroller wheel stopped working after one week.",quality_issue,medium,frustrated,Stopped working
+QUAL-004,"The product looks completely different from the photos on your website.",quality_issue,medium,frustrated,Not as described
+QUAL-005,"The bottle sterilizer box was open and parts are missing.",quality_issue,medium,frustrated,Missing parts
+QUAL-006,"The clothes have a bad smell and stains. I cannot use this for my newborn.",quality_issue,high,angry,Quality concern for newborn
+PAY-001,"My card was charged twice for the same order.",payment_issue,high,frustrated,Double charge
+PAY-002,"Payment was deducted but the order still says payment pending.",payment_issue,medium,frustrated,Payment pending after deduction
+PAY-003,"The invoice amount is higher than what I confirmed at checkout.",payment_issue,medium,frustrated,Wrong amount
+PAY-004,"I NEED my money back. You charged me and there is no order number!!!",payment_issue,high,angry,Angry no order after payment
+ORD-001,"I received size 3 diapers but ordered size 5.",order_issue,medium,frustrated,Wrong size
+ORD-002,"I accidentally ordered the same item twice. Can you cancel one before shipping?",order_issue,low,neutral,Duplicate order before shipment
+ORD-003,"The item in the box is not what I ordered.",order_issue,medium,frustrated,Wrong item
+ORD-004,"I chose pink but received blue. This is for a birthday gift tomorrow.",order_issue,critical,frustrated,Wrong color deadline
+ORD-005,"Can I change the size before the order ships?",order_issue,low,neutral,Order change request
+COM-001,"Your customer service keeps sending template replies and nobody solves the issue.",complaint,medium,frustrated,Template replies complaint
+COM-002,"This is the worst support experience. I will never order from Mumzworld again!!!",complaint,high,angry,Strong complaint
+COM-003,"The agent was rude on the phone and closed the chat without helping.",complaint,high,angry,Rude staff
+COM-004,"I am disappointed because nobody followed up after promising a call back.",complaint,medium,frustrated,No follow-up
+COM-005,"I have a sick baby and your team is ignoring my messages.",complaint,critical,pleading,Medical urgency
+COM-006,"Your service used to be good but now every issue takes days.",complaint,medium,frustrated,General dissatisfaction
+COM-007,"I want to speak to a manager because support is not helping.",complaint,medium,frustrated,Escalation request
+COM-008,"Great job losing my order and then copying the same reply again.",complaint,high,angry,Sarcasm plus complaint

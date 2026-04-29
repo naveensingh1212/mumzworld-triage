@@ -1,0 +1,1304 @@
+{
+  "summary": {
+    "evaluated_at": "2026-04-29T05:10:56.835558+00:00",
+    "mode": "direct",
+    "total": 42,
+    "elapsed_seconds": 38.05,
+    "accuracy": {
+      "exact": {
+        "correct": 42,
+        "total": 42,
+        "percent": 100.0
+      },
+      "category": {
+        "correct": 42,
+        "total": 42,
+        "percent": 100.0
+      },
+      "urgency": {
+        "correct": 42,
+        "total": 42,
+        "percent": 100.0
+      },
+      "sentiment": {
+        "correct": 42,
+        "total": 42,
+        "percent": 100.0
+      }
+    },
+    "accuracy_by_category": {
+      "complaint": {
+        "correct": 8,
+        "total": 8,
+        "percent": 100.0
+      },
+      "delivery_issue": {
+        "correct": 13,
+        "total": 13,
+        "percent": 100.0
+      },
+      "order_issue": {
+        "correct": 5,
+        "total": 5,
+        "percent": 100.0
+      },
+      "payment_issue": {
+        "correct": 4,
+        "total": 4,
+        "percent": 100.0
+      },
+      "quality_issue": {
+        "correct": 6,
+        "total": 6,
+        "percent": 100.0
+      },
+      "refund_issue": {
+        "correct": 6,
+        "total": 6,
+        "percent": 100.0
+      }
+    },
+    "accuracy_by_urgency": {
+      "critical": {
+        "correct": 6,
+        "total": 6,
+        "percent": 100.0
+      },
+      "high": {
+        "correct": 10,
+        "total": 10,
+        "percent": 100.0
+      },
+      "low": {
+        "correct": 5,
+        "total": 5,
+        "percent": 100.0
+      },
+      "medium": {
+        "correct": 21,
+        "total": 21,
+        "percent": 100.0
+      }
+    },
+    "accuracy_by_sentiment": {
+      "angry": {
+        "correct": 10,
+        "total": 10,
+        "percent": 100.0
+      },
+      "frustrated": {
+        "correct": 24,
+        "total": 24,
+        "percent": 100.0
+      },
+      "neutral": {
+        "correct": 5,
+        "total": 5,
+        "percent": 100.0
+      },
+      "pleading": {
+        "correct": 3,
+        "total": 3,
+        "percent": 100.0
+      }
+    },
+    "confidence_calibration": {
+      "high_confidence_0.9_plus": {
+        "correct": 0,
+        "total": 0,
+        "percent": 0.0
+      },
+      "medium_confidence_0.7_to_0.9": {
+        "correct": 42,
+        "total": 42,
+        "percent": 100.0
+      },
+      "low_confidence_below_0.7": {
+        "correct": 0,
+        "total": 0,
+        "percent": 0.0
+      }
+    },
+    "failure_count": 0,
+    "fallback_count": 42
+  },
+  "results": [
+    {
+      "id": "DEL-001",
+      "email_text": "My order was supposed to arrive yesterday and the tracking has not moved. I need it for my baby shower today. Please help.",
+      "expected": {
+        "category": "delivery_issue",
+        "urgency": "critical",
+        "sentiment": "pleading"
+      },
+      "predicted": {
+        "category": "delivery_issue",
+        "subcategory": "delivery_problem",
+        "urgency": "critical",
+        "sentiment": "pleading",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is delivery_issue with critical urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "logistics",
+        "route_escalate": true
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "DEL-002",
+      "email_text": "I paid for fast delivery but my diapers still have not arrived after 5 days. This is ridiculous.",
+      "expected": {
+        "category": "delivery_issue",
+        "urgency": "high",
+        "sentiment": "angry"
+      },
+      "predicted": {
+        "category": "delivery_issue",
+        "subcategory": "delivery_problem",
+        "urgency": "high",
+        "sentiment": "angry",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is delivery_issue with high urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "logistics",
+        "route_escalate": true
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "DEL-003",
+      "email_text": "The courier says delivered but I never received anything. Nobody called me.",
+      "expected": {
+        "category": "delivery_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "delivery_issue",
+        "subcategory": "delivery_problem",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is delivery_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "logistics",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "DEL-004",
+      "email_text": "My package went to the wrong address and the driver is not answering.",
+      "expected": {
+        "category": "delivery_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "delivery_issue",
+        "subcategory": "delivery_problem",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is delivery_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "logistics",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "DEL-005",
+      "email_text": "The app shows shipped but there is no tracking update for 3 days.",
+      "expected": {
+        "category": "delivery_issue",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "predicted": {
+        "category": "delivery_issue",
+        "subcategory": "delivery_problem",
+        "urgency": "low",
+        "sentiment": "neutral",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is delivery_issue with low urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "logistics",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "DEL-006",
+      "email_text": "I am flying tomorrow and the stroller has not arrived. I need an urgent update.",
+      "expected": {
+        "category": "delivery_issue",
+        "urgency": "critical",
+        "sentiment": "pleading"
+      },
+      "predicted": {
+        "category": "delivery_issue",
+        "subcategory": "delivery_problem",
+        "urgency": "critical",
+        "sentiment": "pleading",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is delivery_issue with critical urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "logistics",
+        "route_escalate": true
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "DEL-007",
+      "email_text": "Why promise same day delivery if you cannot deliver? I waited all day and nothing came!!!",
+      "expected": {
+        "category": "delivery_issue",
+        "urgency": "high",
+        "sentiment": "angry"
+      },
+      "predicted": {
+        "category": "delivery_issue",
+        "subcategory": "delivery_problem",
+        "urgency": "high",
+        "sentiment": "angry",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is delivery_issue with high urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "logistics",
+        "route_escalate": true
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "DEL-008",
+      "email_text": "Order MW1008 is late. Can you please tell me when it will arrive?",
+      "expected": {
+        "category": "delivery_issue",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "predicted": {
+        "category": "delivery_issue",
+        "subcategory": "delivery_problem",
+        "urgency": "low",
+        "sentiment": "neutral",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is delivery_issue with low urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "logistics",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "DEL-009",
+      "email_text": "The driver cancelled delivery twice and my baby formula is still missing.",
+      "expected": {
+        "category": "delivery_issue",
+        "urgency": "high",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "delivery_issue",
+        "subcategory": "delivery_problem",
+        "urgency": "high",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is delivery_issue with high urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "logistics",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "DEL-010",
+      "email_text": "The courier asked me to collect from a location far away although I selected home delivery.",
+      "expected": {
+        "category": "delivery_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "delivery_issue",
+        "subcategory": "delivery_problem",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is delivery_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "logistics",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "DEL-011",
+      "email_text": "My order has been out for delivery since morning. It is now night and no one contacted me.",
+      "expected": {
+        "category": "delivery_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "delivery_issue",
+        "subcategory": "delivery_problem",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is delivery_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "logistics",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "DEL-012",
+      "email_text": "I changed my address before dispatch but it is still going to the old location.",
+      "expected": {
+        "category": "delivery_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "delivery_issue",
+        "subcategory": "delivery_problem",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is delivery_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "logistics",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "DEL-013",
+      "email_text": "Thank you for the amazing delivery service. Three days late and still no diapers.",
+      "expected": {
+        "category": "delivery_issue",
+        "urgency": "high",
+        "sentiment": "angry"
+      },
+      "predicted": {
+        "category": "delivery_issue",
+        "subcategory": "delivery_problem",
+        "urgency": "high",
+        "sentiment": "angry",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is delivery_issue with high urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "logistics",
+        "route_escalate": true
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "REF-001",
+      "email_text": "I returned the breast pump two weeks ago and still did not receive my refund.",
+      "expected": {
+        "category": "refund_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "refund_issue",
+        "subcategory": "refund_delay",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is refund_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "finance",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "REF-002",
+      "email_text": "You refunded only half the amount. I paid AED 420 and received AED 210.",
+      "expected": {
+        "category": "refund_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "refund_issue",
+        "subcategory": "refund_delay",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is refund_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "finance",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "REF-003",
+      "email_text": "I cancelled my order immediately but the money is still not back in my account.",
+      "expected": {
+        "category": "refund_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "refund_issue",
+        "subcategory": "refund_delay",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is refund_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "finance",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "REF-004",
+      "email_text": "I have emailed 5 times about my refund. If this is not solved today I will report it.",
+      "expected": {
+        "category": "refund_issue",
+        "urgency": "critical",
+        "sentiment": "angry"
+      },
+      "predicted": {
+        "category": "refund_issue",
+        "subcategory": "refund_delay",
+        "urgency": "critical",
+        "sentiment": "angry",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is refund_issue with critical urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "finance",
+        "route_escalate": true
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "REF-005",
+      "email_text": "When will my refund be processed for order MW1018?",
+      "expected": {
+        "category": "refund_issue",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "predicted": {
+        "category": "refund_issue",
+        "subcategory": "refund_delay",
+        "urgency": "low",
+        "sentiment": "neutral",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is refund_issue with low urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "finance",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "REF-006",
+      "email_text": "My refund was sent to store credit but I asked for bank refund.",
+      "expected": {
+        "category": "refund_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "refund_issue",
+        "subcategory": "refund_delay",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is refund_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "finance",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "QUAL-001",
+      "email_text": "The baby monitor arrived damaged and the screen does not turn on.",
+      "expected": {
+        "category": "quality_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "quality_issue",
+        "subcategory": "product_quality",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is quality_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "quality_control",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "QUAL-002",
+      "email_text": "The toy has a sharp broken edge. This is dangerous for my child.",
+      "expected": {
+        "category": "quality_issue",
+        "urgency": "critical",
+        "sentiment": "angry"
+      },
+      "predicted": {
+        "category": "quality_issue",
+        "subcategory": "product_quality",
+        "urgency": "critical",
+        "sentiment": "angry",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is quality_issue with critical urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "quality_control",
+        "route_escalate": true
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "QUAL-003",
+      "email_text": "The stroller wheel stopped working after one week.",
+      "expected": {
+        "category": "quality_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "quality_issue",
+        "subcategory": "product_quality",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is quality_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "quality_control",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "QUAL-004",
+      "email_text": "The product looks completely different from the photos on your website.",
+      "expected": {
+        "category": "quality_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "quality_issue",
+        "subcategory": "product_quality",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is quality_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "quality_control",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "QUAL-005",
+      "email_text": "The bottle sterilizer box was open and parts are missing.",
+      "expected": {
+        "category": "quality_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "quality_issue",
+        "subcategory": "product_quality",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is quality_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "quality_control",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "QUAL-006",
+      "email_text": "The clothes have a bad smell and stains. I cannot use this for my newborn.",
+      "expected": {
+        "category": "quality_issue",
+        "urgency": "high",
+        "sentiment": "angry"
+      },
+      "predicted": {
+        "category": "quality_issue",
+        "subcategory": "product_quality",
+        "urgency": "high",
+        "sentiment": "angry",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is quality_issue with high urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "quality_control",
+        "route_escalate": true
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "PAY-001",
+      "email_text": "My card was charged twice for the same order.",
+      "expected": {
+        "category": "payment_issue",
+        "urgency": "high",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "payment_issue",
+        "subcategory": "payment_problem",
+        "urgency": "high",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is payment_issue with high urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "finance",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "PAY-002",
+      "email_text": "Payment was deducted but the order still says payment pending.",
+      "expected": {
+        "category": "payment_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "payment_issue",
+        "subcategory": "payment_problem",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is payment_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "finance",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "PAY-003",
+      "email_text": "The invoice amount is higher than what I confirmed at checkout.",
+      "expected": {
+        "category": "payment_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "payment_issue",
+        "subcategory": "payment_problem",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is payment_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "finance",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "PAY-004",
+      "email_text": "I NEED my money back. You charged me and there is no order number!!!",
+      "expected": {
+        "category": "payment_issue",
+        "urgency": "high",
+        "sentiment": "angry"
+      },
+      "predicted": {
+        "category": "payment_issue",
+        "subcategory": "payment_problem",
+        "urgency": "high",
+        "sentiment": "angry",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is payment_issue with high urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "finance",
+        "route_escalate": true
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "ORD-001",
+      "email_text": "I received size 3 diapers but ordered size 5.",
+      "expected": {
+        "category": "order_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "order_issue",
+        "subcategory": "order_change_or_wrong_item",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is order_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "customer_success",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "ORD-002",
+      "email_text": "I accidentally ordered the same item twice. Can you cancel one before shipping?",
+      "expected": {
+        "category": "order_issue",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "predicted": {
+        "category": "order_issue",
+        "subcategory": "order_change_or_wrong_item",
+        "urgency": "low",
+        "sentiment": "neutral",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is order_issue with low urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "customer_success",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "ORD-003",
+      "email_text": "The item in the box is not what I ordered.",
+      "expected": {
+        "category": "order_issue",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "order_issue",
+        "subcategory": "order_change_or_wrong_item",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is order_issue with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "customer_success",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "ORD-004",
+      "email_text": "I chose pink but received blue. This is for a birthday gift tomorrow.",
+      "expected": {
+        "category": "order_issue",
+        "urgency": "critical",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "order_issue",
+        "subcategory": "order_change_or_wrong_item",
+        "urgency": "critical",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is order_issue with critical urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "customer_success",
+        "route_escalate": true
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "ORD-005",
+      "email_text": "Can I change the size before the order ships?",
+      "expected": {
+        "category": "order_issue",
+        "urgency": "low",
+        "sentiment": "neutral"
+      },
+      "predicted": {
+        "category": "order_issue",
+        "subcategory": "order_change_or_wrong_item",
+        "urgency": "low",
+        "sentiment": "neutral",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is order_issue with low urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "customer_success",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "COM-001",
+      "email_text": "Your customer service keeps sending template replies and nobody solves the issue.",
+      "expected": {
+        "category": "complaint",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "complaint",
+        "subcategory": "support_experience",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is complaint with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "customer_success",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "COM-002",
+      "email_text": "This is the worst support experience. I will never order from Mumzworld again!!!",
+      "expected": {
+        "category": "complaint",
+        "urgency": "high",
+        "sentiment": "angry"
+      },
+      "predicted": {
+        "category": "complaint",
+        "subcategory": "support_experience",
+        "urgency": "high",
+        "sentiment": "angry",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is complaint with high urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "customer_success",
+        "route_escalate": true
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "COM-003",
+      "email_text": "The agent was rude on the phone and closed the chat without helping.",
+      "expected": {
+        "category": "complaint",
+        "urgency": "high",
+        "sentiment": "angry"
+      },
+      "predicted": {
+        "category": "complaint",
+        "subcategory": "support_experience",
+        "urgency": "high",
+        "sentiment": "angry",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is complaint with high urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "customer_success",
+        "route_escalate": true
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "COM-004",
+      "email_text": "I am disappointed because nobody followed up after promising a call back.",
+      "expected": {
+        "category": "complaint",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "complaint",
+        "subcategory": "support_experience",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is complaint with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "customer_success",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "COM-005",
+      "email_text": "I have a sick baby and your team is ignoring my messages.",
+      "expected": {
+        "category": "complaint",
+        "urgency": "critical",
+        "sentiment": "pleading"
+      },
+      "predicted": {
+        "category": "complaint",
+        "subcategory": "support_experience",
+        "urgency": "critical",
+        "sentiment": "pleading",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is complaint with critical urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "customer_success",
+        "route_escalate": true
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "COM-006",
+      "email_text": "Your service used to be good but now every issue takes days.",
+      "expected": {
+        "category": "complaint",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "complaint",
+        "subcategory": "support_experience",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is complaint with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "customer_success",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "COM-007",
+      "email_text": "I want to speak to a manager because support is not helping.",
+      "expected": {
+        "category": "complaint",
+        "urgency": "medium",
+        "sentiment": "frustrated"
+      },
+      "predicted": {
+        "category": "complaint",
+        "subcategory": "support_experience",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is complaint with medium urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "customer_success",
+        "route_escalate": false
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    },
+    {
+      "id": "COM-008",
+      "email_text": "Great job losing my order and then copying the same reply again.",
+      "expected": {
+        "category": "complaint",
+        "urgency": "high",
+        "sentiment": "angry"
+      },
+      "predicted": {
+        "category": "complaint",
+        "subcategory": "support_experience",
+        "urgency": "high",
+        "sentiment": "angry",
+        "confidence": 0.82,
+        "reasoning": "Fallback rules classified the message because the LLM API was unavailable. The detected intent is complaint with high urgency.",
+        "response_en": "We are sorry for the trouble. We have routed this case to the right team and will prioritize an update with the next action and timeline. Reference: MW-FALLBACK-001.",
+        "response_ar": "نعتذر عن الإزعاج. تم تحويل طلبك إلى الفريق المختص وسنقوم بتزويدك بتحديث واضح عن الخطوة التالية والمدة المتوقعة. رقم المرجع: MW-FALLBACK-001.",
+        "route_primary": "customer_success",
+        "route_escalate": true
+      },
+      "matches": {
+        "category": true,
+        "urgency": true,
+        "sentiment": true,
+        "exact": true
+      },
+      "error": null
+    }
+  ],
+  "failures": []
+}
