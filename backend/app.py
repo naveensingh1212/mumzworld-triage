@@ -42,10 +42,18 @@ class ClassifyRequest(BaseModel):
 
 app = FastAPI()
 
+
+def get_cors_origins() -> list[str]:
+    origins = os.getenv("FRONTEND_ORIGINS", "").strip()
+    if not origins:
+        return ["*"]
+    return [origin.strip() for origin in origins.split(",") if origin.strip()]
+
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
+    allow_origins=get_cors_origins(),
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
@@ -362,4 +370,5 @@ async def classify_email(request: ClassifyRequest) -> dict:
 
 
 if __name__ == "__main__":
-    uvicorn.run(app, host="127.0.0.1", port=5000)
+    port = int(os.getenv("PORT", "5000"))
+    uvicorn.run(app, host="0.0.0.0", port=port)
